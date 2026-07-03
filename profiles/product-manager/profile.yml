@@ -1,0 +1,75 @@
+candidate:
+  full_name: "Harry Neo / 刘华林"
+  email: ""
+  phone: ""
+  location: "Shenzhen, China"
+  linkedin: "linkedin.com/in/harry-neo-a10221251"
+  portfolio_url: "https://www.2wood.cn"
+  github: "github.com/Woomou"
+
+target_roles:
+  primary:
+    - "AI产品经理"
+    - "技术产品经理"
+    - "智能硬件产品经理"
+    - "AI应用产品经理"
+    - "Technical Product Manager"
+  archetypes:
+    - name: "AI Product Manager"
+      level: "Associate/Mid"
+      fit: "primary"
+      track: "product"
+      sell_when: "JD emphasizes AI application products, LLM workflows, Agent/Skill products, education AI, or AI evaluation"
+    - name: "Smart Hardware Product Manager"
+      level: "Associate/Mid"
+      fit: "primary"
+      track: "hardware-product"
+      sell_when: "JD emphasizes device-side AI, camera modules, learning tablets, smart hardware, or industrial/consumer hardware"
+    - name: "Technical Product Manager"
+      level: "Mid"
+      fit: "primary"
+      track: "technical-product"
+      sell_when: "JD wants a PM who can talk to engineering deeply and understand infrastructure/cost tradeoffs"
+    - name: "AI Application Engineer"
+      level: "Mid"
+      fit: "secondary"
+      track: "ai-application"
+      sell_when: "JD is implementation-heavy but still product-facing"
+
+narrative:
+  headline: "技术型 AI 产品经理，能把模型能力、成本结构和用户场景连成可上线产品"
+  exit_story: "从工业视觉、教育 AI 到 AI 产品创业验证，经历覆盖技术实现、产品定义、数据分析、上线合规和跨团队协作。下一步希望专注 AI/智能硬件/技术产品经理角色，把可行技术变成可增长产品。"
+  superpowers:
+    - "能同时理解模型能力、工程成本、用户体验和商业化路径"
+    - "用真实数据分析流量、点击、转化、调用量和运行成本"
+    - "能和研发深聊实现，也能给运营/商务输出可理解的数据报表"
+    - "有 AI 教育、内容生成、智能硬件和工业场景的复合经验"
+  proof_points:
+    - name: "短剧猫 AI 工作流"
+      hero_metric: "公网日均 100+ API 调用，支付/积分/订阅/订单/转化分析闭环"
+      track: "product"
+    - name: "英语测评 APP"
+      hero_metric: "20+ 教材、8000+ 词组、32000+ 词图，覆盖听说读写拼"
+      track: "edtech-product"
+    - name: "学习机疲劳监控"
+      hero_metric: "人脸检测 >=99%，响应 <250ms，用户测试疲劳提醒采纳率 >80%"
+      track: "hardware-product"
+    - name: "SEO 自动优化工具"
+      hero_metric: "支持中英识别和外贸静态站元数据自动生成"
+      track: "growth-product"
+
+compensation:
+  target_range: "RMB 23K-26K x 13"
+  currency: "CNY"
+  minimum: "RMB 20K x 13"
+  location_flexibility: "深圳、广州、上海优先；可考虑日本、美国、马来西亚；接受现场、混合或远程。"
+
+location:
+  country: "China"
+  city: "Shenzhen"
+  timezone: "Asia/Shanghai"
+  visa_status: "To confirm"
+  onsite_availability: "Open to on-site, hybrid, and remote"
+
+cv:
+  output_format: "html"

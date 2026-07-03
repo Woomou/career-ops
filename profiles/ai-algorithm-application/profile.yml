@@ -1,0 +1,75 @@
+candidate:
+  full_name: "Harry Neo / 刘华林"
+  email: ""
+  phone: ""
+  location: "Shenzhen, China"
+  linkedin: "linkedin.com/in/harry-neo-a10221251"
+  portfolio_url: "https://www.2wood.cn"
+  github: "github.com/Woomou"
+
+target_roles:
+  primary:
+    - "AI算法工程师"
+    - "AI应用工程师"
+    - "算法工程师"
+    - "AI Application Engineer"
+    - "LLM / AI Product Engineer"
+  archetypes:
+    - name: "AI Application Engineer"
+      level: "Mid-Senior"
+      fit: "primary"
+      track: "ai-application"
+      sell_when: "JD emphasizes AI services, LLM workflows, education AI, knowledge bases, or production AI applications"
+    - name: "Algorithm Engineer"
+      level: "Mid-Senior"
+      fit: "primary"
+      track: "algorithm"
+      sell_when: "JD emphasizes graph reasoning, question generation, TTS/phoneme, OCR, fatigue detection, or CV algorithms"
+    - name: "LLMOps / AI Platform Engineer"
+      level: "Mid"
+      fit: "secondary"
+      track: "ai-platform"
+      sell_when: "JD emphasizes Kubernetes, GitOps, HPA, high-concurrency AI services, monitoring, or multi-model API integration"
+    - name: "AI Product Manager"
+      level: "Associate/Mid"
+      fit: "adjacent"
+      track: "product"
+      sell_when: "JD wants a technical PM who can deeply understand AI feasibility and implementation cost"
+
+narrative:
+  headline: "AI 应用与算法工程师，擅长把知识图谱、模型服务和业务 SOP 落成产品"
+  exit_story: "过去几年从工业视觉到教育 AI，再到 AI 产品创业验证，核心路线是把算法能力变成可部署、可扩展、可被业务团队使用的应用。下一步希望聚焦 AI/算法/应用工程，把模型、数据、产品和基础设施连接起来。"
+  superpowers:
+    - "能从业务 SOP 抽象出 AI 助手、知识库和自动化服务"
+    - "既能做算法指标，也能部署高并发服务和监控体系"
+    - "有教育 AI、工业视觉、LLM 工作流和 AI SaaS 产品经验"
+    - "能和产品、研发、运营、市场共同推进 AI 产品迭代"
+  proof_points:
+    - name: "K12 知识图谱与题目生成"
+      hero_metric: "5M 节点 / 700K 关系，20K QPS，99.9% 查询 500ms 内返回"
+      track: "ai-application"
+    - name: "英语测评 APP"
+      hero_metric: "20+ 教材、8000+ 词组、32000+ 词图，IPA 对齐 100%，OCR >99%"
+      track: "algorithm"
+    - name: "学习机疲劳监控"
+      hero_metric: "人脸检测 >=99%，疲劳后验 >=93%，响应 <250ms"
+      track: "algorithm"
+    - name: "短剧猫 AI 工作流"
+      hero_metric: "公网日均 100+ API 调用，多模型积分结算和支付转化分析"
+      track: "ai-product"
+
+compensation:
+  target_range: "RMB 24K-27K x 13"
+  currency: "CNY"
+  minimum: "RMB 22K x 13"
+  location_flexibility: "深圳、广州、上海优先；可考虑日本、美国、马来西亚；接受现场、混合或远程。"
+
+location:
+  country: "China"
+  city: "Shenzhen"
+  timezone: "Asia/Shanghai"
+  visa_status: "To confirm"
+  onsite_availability: "Open to on-site, hybrid, and remote"
+
+cv:
+  output_format: "html"

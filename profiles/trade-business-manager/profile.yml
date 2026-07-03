@@ -1,0 +1,75 @@
+candidate:
+  full_name: "Harry Neo / 刘华林"
+  email: ""
+  phone: ""
+  location: "Shenzhen, China"
+  linkedin: "linkedin.com/in/harry-neo-a10221251"
+  portfolio_url: "https://www.2wood.cn"
+  github: "github.com/Woomou"
+
+target_roles:
+  primary:
+    - "商贸经理"
+    - "技术商务经理"
+    - "海外B2B商务"
+    - "GTM Manager"
+    - "Technical Business Development"
+  archetypes:
+    - name: "Technical Business Manager"
+      level: "Associate/Mid"
+      fit: "primary"
+      track: "trade-business"
+      sell_when: "JD emphasizes technical products, solution communication, customer coordination, contracts, pricing, and delivery"
+    - name: "Overseas B2B / GTM Manager"
+      level: "Associate/Mid"
+      fit: "primary"
+      track: "gtm"
+      sell_when: "JD emphasizes overseas markets, smart hardware, SaaS, GTM, market entry, or channel coordination"
+    - name: "Technical Sales / Solution Consultant"
+      level: "Mid"
+      fit: "secondary"
+      track: "solution"
+      sell_when: "JD needs a business-facing person who can understand engineering details and produce proposals"
+    - name: "Product Manager"
+      level: "Associate/Mid"
+      fit: "adjacent"
+      track: "product"
+      sell_when: "JD is commercial-product hybrid with AI or smart hardware"
+
+narrative:
+  headline: "技术型商贸经理，懂 AI/智能硬件，也能推进报价、合同、交付和转化"
+  exit_story: "双学位背景和项目经历横跨国际贸易、软件工程、智能制造和 AI 产品商业化。下一步希望转向技术商务、海外 B2B、GTM 或解决方案商务角色，把技术产品转化为客户能买、团队能交付、业务能复盘的项目。"
+  superpowers:
+    - "懂技术细节，能把复杂方案翻译成客户和业务团队可理解的价值"
+    - "有 BOM、合同、方案、验收报告和项目回款闭环经验"
+    - "理解 SaaS/AI 产品的成本、支付、转化和运营数据"
+    - "具备国际贸易、跨文化理解和英文工作沟通基础"
+  proof_points:
+    - name: "智能制造项目商务与交付"
+      hero_metric: "参与项目闭环交付，支持约 200 万工程收入，综合识别准确率 >99%"
+      track: "trade-business"
+    - name: "短剧猫 AI 工作流商业化"
+      hero_metric: "支付/积分/订阅/订单/转化分析接入，公网日均 100+ API 调用"
+      track: "gtm"
+    - name: "就业指导处运营"
+      hero_metric: "完成多场宣讲会、双选会和企业招聘信息处理"
+      track: "operations"
+    - name: "AMM 离岸人民币流动池模型"
+      hero_metric: "国际贸易 + 数学模拟 + DeFi 定价机制结合"
+      track: "business-analysis"
+
+compensation:
+  target_range: "RMB 20K-30K x 13"
+  currency: "CNY"
+  minimum: "RMB 18K x 13"
+  location_flexibility: "深圳、广州、上海优先；可考虑日本、美国、马来西亚；接受现场、混合或远程，可配合商务出差。"
+
+location:
+  country: "China"
+  city: "Shenzhen"
+  timezone: "Asia/Shanghai"
+  visa_status: "To confirm"
+  onsite_availability: "Open to travel, on-site, hybrid, and remote"
+
+cv:
+  output_format: "html"

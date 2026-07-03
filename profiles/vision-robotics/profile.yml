@@ -1,0 +1,75 @@
+candidate:
+  full_name: "Harry Neo / 刘华林"
+  email: ""
+  phone: ""
+  location: "Shenzhen, China"
+  linkedin: "linkedin.com/in/harry-neo-a10221251"
+  portfolio_url: "https://www.2wood.cn"
+  github: "github.com/Woomou"
+
+target_roles:
+  primary:
+    - "视觉算法工程师"
+    - "机器人工程师"
+    - "工业视觉工程师"
+    - "Computer Vision Engineer"
+    - "Robotics Perception Engineer"
+  archetypes:
+    - name: "Industrial Computer Vision Engineer"
+      level: "Mid-Senior"
+      fit: "primary"
+      track: "vision-robotics"
+      sell_when: "JD emphasizes AOI, defect detection, measurement, point clouds, factory deployment, robotics perception, or camera test systems"
+    - name: "Robotics / Intelligent Manufacturing Engineer"
+      level: "Mid-Senior"
+      fit: "primary"
+      track: "vision-robotics"
+      sell_when: "JD emphasizes robot/production-line integration, visual positioning, automation, on-site commissioning, or smart factory projects"
+    - name: "AI Application Engineer"
+      level: "Mid-Senior"
+      fit: "secondary"
+      track: "ai-application"
+      sell_when: "JD wants AI services and production software around perception systems"
+    - name: "Technical Product Manager"
+      level: "Associate/Mid"
+      fit: "adjacent"
+      track: "product"
+      sell_when: "JD wants a technical PM for smart hardware, industrial automation, or AI devices"
+
+narrative:
+  headline: "工业视觉与机器人感知工程师，能从算法到产线现场闭环交付"
+  exit_story: "从钢厂智能制造到 Apple 相机测试，再到 AI 产品快速落地，下一步希望回到视觉/机器人/智能制造一线，把图像、点云、测试数据和现场工艺约束转化为稳定可验收的系统。"
+  superpowers:
+    - "把工业现场问题拆成可测量、可验收的视觉算法指标"
+    - "兼具算法、数据分析、现场沟通、文档和专利交付能力"
+    - "能在 Python/C++/Docker/Kubernetes 与产线设备之间打通工程链路"
+    - "有 Apple 供应链相机测试和智能制造项目交付经验"
+  proof_points:
+    - name: "太原重机钢板识别系统"
+      hero_metric: "定位误差 <=3mm，准确率/召回率 >99%，推理时间 1400ms -> 120ms"
+      track: "vision-robotics"
+    - name: "新疆八钢冷轧酸洗入口段无人化系统"
+      hero_metric: "综合识别准确率 >99%，缩短穿带时间，减少人工操作，项目收入约 200 万"
+      track: "vision-robotics"
+    - name: "Apple Camera 模组外观检测设备"
+      hero_metric: "改进细小缺陷解析能力，推动检测设备进入二期计划"
+      track: "vision-robotics"
+    - name: "6 项工业视觉相关专利"
+      hero_metric: "覆盖偏移越界、图像推理加速、工件定位、钢卷异常检测等场景"
+      track: "patents"
+
+compensation:
+  target_range: "RMB 24K-30K x 13"
+  currency: "CNY"
+  minimum: "RMB 22K x 13"
+  location_flexibility: "深圳、广州、上海优先；可考虑日本、美国、马来西亚；接受现场、混合或远程，工业现场项目可出差。"
+
+location:
+  country: "China"
+  city: "Shenzhen"
+  timezone: "Asia/Shanghai"
+  visa_status: "To confirm"
+  onsite_availability: "Open to on-site and factory deployment work"
+
+cv:
+  output_format: "html"
