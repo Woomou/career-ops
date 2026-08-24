@@ -1,0 +1,22 @@
+apiVersion: governance.re8ch.com/v1alpha1
+kind: ProjectBinding
+metadata:
+  name: career-ops
+spec:
+  parent:
+    catalog: career-ops
+    repository: git@gitlab.com:reachievellc/service-backend.git
+    catalogPath: catalogs/career-ops/modules/career-ops
+    submodulePath: catalogs/career-ops/modules/career-ops/source
+  identity:
+    maintainerAddress: career-ops-maintain@phonaid.com
+    accountClass: project-maintainer
+    googleWorkspacePolicy: eligible
+  workspace:
+    name: career-ops-maintain
+    oneActivePerAccount: true
+    branchPrefix: workspace/career-ops-maintain/
+  contract:
+    transport: branch-pull-request
+    completion: pull-request-closed
+    evidenceAuthority: kubernetes
