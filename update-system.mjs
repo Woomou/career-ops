@@ -206,6 +206,9 @@ const SYSTEM_PATHS = [
 
 // User layer paths — NEVER touch these (safety check)
 const USER_PATHS = [
+  'profiles/',
+  'preview-server.mjs',
+  'switch-profile.sh',
   'cv.md',
   'config/profile.yml',
   'modes/_profile.md',
